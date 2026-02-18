@@ -1,0 +1,19 @@
+# Configuration files containing sensitive data
+/config/db.php
+/config/settings.json
+
+# User generated content (uploads)
+/assets/uploads/candidates/*
+/assets/uploads/parties/*
+/assets/uploads/voters/*
+/assets/uploads/admins/*
+!/assets/uploads/**/.gitkeep
+
+# Database backups
+/backups/*
+!/backups/.gitkeep
+
+# System and Log files
+*.log
+.DS_Store
+Thumbs.db
