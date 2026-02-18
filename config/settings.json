@@ -1,0 +1,8 @@
+{
+    "site_name": "Online Voting System",
+    "maintenance_mode": false,
+    "maintenance_message": "Sorry for the inconvenience but we&rsquo;re performing some maintenance at the moment. We&rsquo;ll be back online shortly!",
+    "notification_banner_enabled": false,
+    "notification_banner_content": "",
+    "notification_banner_style": "info"
+}
